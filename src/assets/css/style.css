@@ -809,12 +809,6 @@ body.subpage ul a:has(button) {
 
 /* homepage header */
 
-main > header {
-  overflow: hidden;
-  display: flex;
-  place-items: center;  
-}
-
 .page_home main header {
   max-height: 20em;
 }
@@ -839,12 +833,31 @@ body > header {
 /* other headers */
 
 body > main > header {
+  overflow: hidden;
+  display: flex;
+  place-items: center;    
   max-height: 450px;
   position: relative;
   /* background-color: var(--blue);
   background: url(/assets/img/logo-r-bg.svg) no-repeat center center var(--blue); */
   background-size: cover;
   aspect-ratio: 3/2;
+}
+
+
+body > main > header picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+body > main > header picture img {
+  display: block;
+  width: 100%;
+  height: 100% !important;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 body > main > header:not(:has(img)) {
