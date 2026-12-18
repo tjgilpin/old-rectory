@@ -33,6 +33,9 @@
   aspect-ratio: 15/9;
   grid-template-columns: 1fr;
   grid-template-rows: 3fr 2fr 1fr;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;  
 }
 
 .card-wrapper-upcoming-events .card-image {
