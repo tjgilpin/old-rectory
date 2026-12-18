@@ -14,14 +14,7 @@ template:
 ---
 **BREAD WORKSHOPS WITH EMMANUEL HADJIANDREOU**
 
-**NOVEMBER**
-
-* 17 November - Introduction to Rye Sourdough
-
-**DECEMBER**
-
-* 8 December - Introduction to Rye Sourdough
-* 15 December - Festive Christmas Bread Wreath
+### 2027 Dates to Be Announced Soon!
 
 #### Class Price: £75 per person. Includes nibbles and wine.
 
