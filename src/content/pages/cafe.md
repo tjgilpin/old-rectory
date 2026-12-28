@@ -15,6 +15,10 @@ sections:
     sectionimage: /assets/img/24-dsc06550.jpg
     url: sunday-lunch
     cta: View Menus & Book
+  - title: Private Hire
+    sectionimage: /assets/img/our-wedding-day-326.jpg
+    url: private-hire
+    cta: View Options & Book
 gallery: []
 order: 110
 ---
@@ -41,26 +45,3 @@ For private hire enquiries, please contact us by email or telephone.
 While this marks the end of one chapter, it is the beginning of another. We are incredibly grateful to everyone who has supported the café since opening and look forward to welcoming you back to enjoy everything that lies ahead.
 
 Thank you for being part of our journey.
-
-Team Old Rectory
-
-<hr/>
-
-
-
-
-
-</div>
-
-
-</div>
-
-<div class="menu-text">
-
-**Allergies & Dietary Requirements**
-
-Many of our dishes can be made to suit a vegetarian, vegan, or gluten-free diet. We also stock a selection of dairy alternatives. Should you have any allergies or dietary requirements, please speak to us about how we can accommodate them.
-
-Service charge is not included.
-
-</div>
