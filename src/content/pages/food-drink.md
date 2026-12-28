@@ -6,17 +6,6 @@ title: Food & Drink
 pageslug: food-drink
 headerimage: /assets/img/food.jpg
 sections:
-  - title: Christmas at The Old Rectory
-    sectionimage: /assets/img/10-dsc06655.jpg
-    body: >-
-      This year, there are four very different ways to celebrate, from a relaxed
-      Orchard Road feast to an indulgent five-course Christmas dinner, with
-      plenty in between.
-
-
-      Think festive feasting, flowing drinks, candlelit tables, Christmas cocktails and plenty of reasons to stay a little longer.
-    url: christmas-at-the-old-rectory
-    cta: View Menus & Book
   - title: ORCHARD ROAD SOUTH-EAST ASIAN INSPIRED CUISINE AT THE CAFE
     sectionimage: /assets/img/16-_dsc8734.jpg
     body: Orchard Road every Friday and Saturday evening with chef Rob Hills at Café
