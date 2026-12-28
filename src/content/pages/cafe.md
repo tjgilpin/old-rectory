@@ -13,6 +13,8 @@ sections:
   - title: Sunday Lunch
     body: Every Sunday at the Cafe
     sectionimage: /assets/img/24-dsc06550.jpg
+    url: sunday-lunch
+    cta: View Menus & Book
 gallery: []
 order: 110
 ---
