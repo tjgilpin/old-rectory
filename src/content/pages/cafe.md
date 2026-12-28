@@ -9,7 +9,7 @@ sections:
     sectionimage: /assets/img/11-_dsc8257.jpg
     body: Every Thursday and Friday at The Cafe
     url: orchard-rd
-    cta: view menu and book
+    cta: View Menus & Book
   - title: Sunday Lunch
     body: Every Sunday at the Cafe
     sectionimage: /assets/img/24-dsc06550.jpg
