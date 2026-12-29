@@ -80,6 +80,12 @@ collections:
           search_fields: ["title"],  # Searchable by title
           display_fields: ["title"]  # Display title in dropdown
         }
+      - {
+          label: "Link URL",
+          name: "link_url",
+          widget: string,
+          required: true
+        }        
       - { 
           label: "Parent Slug", 
           name: "parent_slug", 
