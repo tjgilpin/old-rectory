@@ -101,7 +101,7 @@ body.subpage_food-and-drink {
   background: var(--orange);
 }
 
-body.subpage:not(.subpage_room-and-treatment-packages) {
+body.subpage:not(.subpage_room-and-treatment-packages, .page_cafe-private-hire) {
   color: var(--white);
 }
 
