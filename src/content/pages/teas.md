@@ -1,6 +1,7 @@
 ---
 type: subpage
 parent_page: Food & Drink
+link_url: /food-drink/teas/
 parent_slug: food-drink
 title: Teas
 headerimage: /assets/img/teas.jpg
