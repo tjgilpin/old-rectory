@@ -21,6 +21,7 @@ sections:
     cta: View Options & Book
 gallery: []
 order: 110
+template: Panel Image Background
 ---
 #### Café at The Old Rectory – A New Chapter
 
