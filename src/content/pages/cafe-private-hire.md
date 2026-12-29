@@ -1,7 +1,7 @@
 ---
 type: subpage
 parent_page: Café
-link_url: /food-drink/cafe-private-hire/
+link_url: /cafe/cafe-private-hire/
 title: Cafe Private Hire
 headerimage: /assets/img/our-wedding-day-327.jpg
 gallery:
