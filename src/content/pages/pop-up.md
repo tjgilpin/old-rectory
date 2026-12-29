@@ -1,6 +1,7 @@
 ---
 type: subpage
 parent_page: Food & Drink
+link_url: food-drink/orchard-rd/
 parent_slug: food-drink
 title: ORCHARD RD
 headerimage: /assets/img/orch-rd.jpg
