@@ -14,11 +14,11 @@ sections:
   - title: Sunday Lunch
     body: Every Sunday at the Cafe
     sectionimage: /assets/img/24-dsc06550.jpg
-    url: sunday-lunch
+    url: /food-drink/sunday-lunch/
     cta: View Menus & Book
   - title: Private Hire
     sectionimage: /assets/img/our-wedding-day-326.jpg
-    url: []
+    url: /cafe/cafe-private-hire/
     cta: View Options & Book
 order: 110
 template: Panel Image Background

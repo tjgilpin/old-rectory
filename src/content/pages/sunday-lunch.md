@@ -1,6 +1,7 @@
 ---
 type: subpage
 parent_page: Food & Drink
+link_url: /food-drink/sunday-lunch/
 parent_slug: food-drink
 title: Sunday Lunch
 headerimage: /assets/img/24-dsc06550.jpg

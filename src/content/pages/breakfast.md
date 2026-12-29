@@ -1,6 +1,7 @@
 ---
 type: subpage
 parent_page: Food & Drink
+link_url: /food-drink/breakfast/
 parent_slug: food-drink
 title: Breakfast
 headerimage: /assets/img/old-rectory-krp006.jpg
