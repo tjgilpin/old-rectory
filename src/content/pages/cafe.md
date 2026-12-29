@@ -18,7 +18,7 @@ sections:
     cta: View Menus & Book
   - title: Private Hire
     sectionimage: /assets/img/our-wedding-day-326.jpg
-    url: []
+    url: /food-drink/cafe-private-hire/
     cta: View Options & Book
 order: 110
 template: Panel Image Background
