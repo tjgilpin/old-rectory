@@ -1,8 +1,9 @@
 ---
-hide: false
-slug: /cafe/
 type: page
 title: Café
+gallery: []
+hide: false
+slug: /cafe/
 headerimage: /assets/img/krp_oldrectory_08.jpg
 sections:
   - title: Orchard Road
@@ -19,8 +20,8 @@ sections:
     sectionimage: /assets/img/our-wedding-day-326.jpg
     url: private-hire
     cta: View Options & Book
-gallery: []
 order: 110
+template: Panel Image Background
 ---
 #### Café at The Old Rectory – A New Chapter
 
