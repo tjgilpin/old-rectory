@@ -795,7 +795,7 @@ body.subpage main ul:not(.breadcrumbs) li {
   text-align-last: left;
 }
 
-body.subpage:not(.subpage_room-and-treatment-packages) a {
+body.subpage:not(.subpage_room-and-treatment-packages, .page_cafe-private-hire) a {
   color: var(--white);
 }
 
