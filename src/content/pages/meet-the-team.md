@@ -19,27 +19,28 @@ sections:
       </p>
     title: Lionel Copley – Owner & Creative Magician
     sectionimage: /assets/img/lionel.jpg
-  - title: Natalie & The House Team – Smiles, Secrets & Service
+  - title: Kayleigh & The House Team – Smiles, Secrets & Service
     sectionimage: /assets/img/nat-team-800x1200.jpg
     body: >-
       <p>
 
-      Running the main house like a well-oiled (and very stylish) machine is Natalie, along with her brilliant team of hospitality heroes. They’ve got hearts of gold, years of experience, and more tips on Hastings that a local tour guide.
+      Running the main house like a well-oiled (and very stylish) machine is Kayleigh, along with her brilliant team of hospitality heroes. They’ve got hearts of gold, years of experience, and more tips on Hastings that a local tour guide.
 
       </p>
 
       <p>
 
-      From greeting you with a grin to delivering breakfasts, weddings &amp; afternoon teas worthy of a Michelin Key, they’ve mastered the art of making every guest feel like royalty – with a cuppa always close by.
+      From greeting you with a grin to delivering breakfasts, weddings & afternoon teas worthy of a Michelin Key, they’ve mastered the art of making every guest feel like royalty – with a cuppa always close by.
 
       </p>
   - body: >-
       <p>
 
-      Orchard Road dishes feature on the daytime menu of The Old Rectory Café and Orchard Road takeovers are happening each Friday and Saturday evening, as well as Sunday lunches with a Rob Hills twist within the Cafe every Sunday.
+      Orchard Road takeovers are happening each Friday and Saturday evening, as well as Sunday lunches with a Rob Hills twist within the Cafe every Sunday.
 
 
       "This is a really exciting time for me and Orchard Road, “ says Rob. “Moving back to The Old Rectory after 12 years allows me to develop the Orchard Road brand even further. We’ll be presenting a more refined experience, featuring old favourites alongside many exciting new dishes"
+
 
       </p>
     sectionimage: /assets/img/260527-orchardrd-4s-07.jpg
@@ -58,26 +59,6 @@ sections:
 
       </p>
     sectionimage: /assets/img/krp06340.jpg
-  - title: Hattie, Lindsey & Tom – Coffee, Cake & Cheer
-    body: >-
-      <p>
-
-      Down in the café, things are brewing — literally. Hattie, Lindsey, and Tom are the smiling trio behind every silky flat white and freshly baked slice of heaven. Hattie rules the café kitchen, curating a day-to-day menu that hits the sweet spot for breakfast, brunch, and lunch. All our cakes? Her handiwork. All the “mmm” sounds coming from the café? Also her fault. You’ve been warned.
-
-      </p>
-
-      <p>
-
-      Out front, Tom and Lindsey are on the grind — making coffees, serving guests, and keeping the good energy flowing with the support of our team of dedicated porters, Jemima, Sam, Sid, Tilly & Cicely . 
-
-      </p>
-
-      <p>
-
-      Whether you’re after a lazy brunch, a speedy espresso, or just an excuse to eat cake (no judgment here), they’re the ones making it happen — with good vibes and great tunes guaranteed.
-
-      </p>
-    sectionimage: /assets/img/hattie-cafe-800x1200.jpg
   - title: Zeline & Marcus – Green-Fingered Geniuses
     body: >-
       <p>
