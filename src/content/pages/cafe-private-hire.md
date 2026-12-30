@@ -15,10 +15,19 @@ template:
 ---
 ### A space for celebrating and coming together
 
-#### Looking ahead, we are also opening the doors to new possibilities by making our café space available for private hire.
+##### Whether you’re planning:
 
-#### Whether you’re planning a special celebration, private meeting, birthday, baby shower, wedding reception or a more intimate gathering, we would love to help bring it to life. Having hosted everything from wedding receptions and baby showers to wakes, we understand that every occasion is personal.
+* A special celebration
+* Private meeting
+* Birthday
+* Baby shower
+* Wedding reception
+* An intimate gathering
+
+We would love to help bring it to life. Having hosted everything from wedding receptions and baby showers to wakes, we understand that every occasion is personal.
 
 We work closely with you to tailor each event to your wishes, taking care of everything from the food and drinks to the finer details, allowing you to simply enjoy the occasion.
 
-For private hire enquiries, please contact us by email or telephone.
+#### For private hire enquiries, please contact us by email or telephone.
+
+Call us on [01424 422410 ](tel:01424422410)or email [info@theoldrectoryhastings.co.uk](mailto:info@theoldrectoryhastings.co.uk?subject=Rooms)
