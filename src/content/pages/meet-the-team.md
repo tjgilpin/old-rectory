@@ -8,7 +8,7 @@ sections:
   - body: >-
       <p>
 
-      Meet Lionel, the man who made The Old Rectory what it is today. With a background in fashion &amp; a flair for interior design, Lionel is the brains (and the eye) behind our beautiful spaces – from the handpicked artwork to the custom-made cushions you won’t want to get up from.
+      Meet Lionel, the man who made The Old Rectory what it is today. With a background in fashion & a flair for interior design, Lionel is the brains (and the eye) behind our beautiful spaces – from the handpicked artwork to the custom-made cushions you won’t want to get up from.
 
       </p>
 
