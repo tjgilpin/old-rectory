@@ -2,7 +2,7 @@
 hide: false
 slug: upcoming-events
 type: page
-title: Upcoming Events
+title: Upcoming Events & Workshops
 headerimage: /assets/img/your-wedding-day-1.jpg
 sections:
   - title: The Great Dixter Experience
@@ -15,13 +15,6 @@ sections:
     body: "**2027 Workshops To Be Announced Soon!**"
     url: bread-workshop
     cta: View Our Workshop
-  - title: Orchard Road at the Cafe
-    body: Chef Rob Hills brings his popular Orchard Road concept to the Old Rectory
-      Cafe, offering a more refined take on his signature Southeast Asian
-      cuisine.
-    url: orchard-rd-events
-    sectionimage: /assets/img/2-_dsc7880.jpg
-    cta: View Our Next Event at the Cafe
 order: 120
 template:
   - Panel Image Background
