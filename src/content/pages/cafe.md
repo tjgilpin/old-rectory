@@ -25,6 +25,6 @@ template: Panel Image Background
 ---
 #### Café at The Old Rectory – A New Chapter
 
-From 2027, our focus will be dedicated to Orchard Road dinners every Friday and Saturday, alongside our much-loved traditional Sunday lunches.
+From 2027, our focus will be on Orchard Road dinners every Friday and Saturday, alongside our much-loved traditional Sunday lunches.
 
 #### Looking ahead, we are also opening the doors to new possibilities by making our café space available for private hire.
