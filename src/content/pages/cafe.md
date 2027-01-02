@@ -24,8 +24,8 @@ gallery: []
 order: 110
 template: Panel Image Background
 ---
-#### Café at The Old Rectory – A New Chapter
+#### From January 2027, The Old Rectory will focus on Orchard Road dining on Fridays and Saturdays, our much-loved Sunday lunches, and private hire for special events and occasions.
 
-From 2027, our focus will be on Orchard Road dinners every Friday and Saturday, alongside our much-loved traditional Sunday lunches.
+Our regular daytime café service has now come to an end, but we look forward to welcoming you for this next chapter. For private hire enquiries, please see the section below.
 
-#### Looking ahead, we are also opening the doors to new possibilities by making our café space available for private hire.
+####
