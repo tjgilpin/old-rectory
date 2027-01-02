@@ -7,7 +7,7 @@ headerimage: /assets/img/krp_oldrectory_08.jpg
 sections:
   - title: Orchard Road
     sectionimage: /assets/img/11-_dsc8257.jpg
-    body: "###### Every Thursday and Friday at The Cafe"
+    body: "###### Every Friday and Saturday at The Cafe"
     url: /food-drink/orchard-rd/
     cta: View Menus & Book
   - title: Sunday Lunch
