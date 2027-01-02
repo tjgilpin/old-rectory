@@ -9,11 +9,11 @@ sections:
     sectionimage: /assets/img/long-border-2-jul-23-richard-bloom-d050623-38-do-not-use-externally.webp
     body: "**Autumn/Winter Package 2026-2027 Booking Now**"
     cta: View Our Package
-    url: great-dixter-experience
+    url: []
   - title: Bread Workshop with Emmanuel Hadiandreou
     sectionimage: /assets/img/66-dsc01095.jpg
     body: "**2027 Workshops To Be Announced Soon!**"
-    url: bread-workshop
+    url: []
     cta: View Our Workshop
 order: 120
 template:
